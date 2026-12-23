@@ -4,9 +4,10 @@ const About = () => (
   <section id="about" className="mb-12">
     <h2 className="text-2xl font-semibold mb-4">About Me</h2>
     <p className="text-gray-300">
-     Motivated Java Developer with foundational knowledge in Java, SPRING BOOT, JDBC, HTML, CSS, JavaScript, Bootstrap. Skilled in time management and 
-presentation, ensuring efficient project execution and clear communication of technical concepts. Passionate about learning and applying innovative solutions to 
-enhance functionality and user experience. Eager to contribute to dynamic teams and grow within the industry
+     Java Full Stack Developer with hands-on experience building web applications using Java, Spring Boot, React.js, and
+MySQL. Skilled in designing REST APIs and integrating them with databases. Familiar with Docker, Linux, and AWS
+deployment, and experienced in data analysis with Python. Quick to learn new tools and focused on clean, maintainable
+code.
     </p>
   </section>
 );
