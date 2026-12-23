@@ -1,17 +1,19 @@
 import React from 'react';
 
 const Contact = () => (
-  <section id="contact" className="mb-12">
-    <h2 className="text-2xl font-semibold mb-4">Contact</h2>
-     <p className="text-gray-300">Phone no.: +91 8849820631 </p>
-    <p className="text-gray-300">Email: jay.prajapati9442@gmail.com</p>
-    <p className="text-gray-300">
-      LinkedIn: <a href="https://www.linkedin.com/in/jay-prajapati-05j" className="text-blue-400 hover:underline">jayprajapati</a>
-    </p>
-    <p className="text-gray-300">
-      GitHub: <a href="https://github.com/jay4756" className="text-blue-400 hover:underline">Jay4756
+  <section id="contact" className="contact-section">
+    <div className="section-container contact-inner">
+      <p className="section-kicker">04 / Contact</p>
+      <h2>Have a project in mind?<br /><span>Let&apos;s build it together.</span></h2>
+      <a href="mailto:jay.prajapati9442@gmail.com" className="contact-email">
+        jay.prajapati9442@gmail.com <span>↗</span>
       </a>
-    </p>
+      <div className="contact-links">
+        <a href="tel:+918849820631">+91 88498 20631</a>
+        <a href="https://www.linkedin.com/in/jay-prajapati-05j" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="https://github.com/jay4756" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
   </section>
 );
 

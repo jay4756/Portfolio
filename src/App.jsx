@@ -8,15 +8,14 @@ import Hero from './components/Hero';
 
 function App() {
   return (
-    <div className="bg-gray-900 text-white min-h-screen">
+    <div className="app-shell">
       <Header />
-      <main className="max-w-4xl mx-auto px-4 py-8">
+      <main>
         <Hero />
         <About />
         <Skills />
         <Projects />
         <Contact />
-
       </main>
     </div>
   );

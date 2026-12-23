@@ -1,14 +1,17 @@
 import React from 'react';
 
 const Header = () => (
-  <header className="bg-gray-800 shadow-md">
-    <div className="max-w-4xl mx-auto px-4 py-4 flex justify-between items-center">
-      <h1 className="text-xl font-bold">Jay Prajapati</h1>
-      <nav className="space-x-4">
-        <a href="#about" className="hover:text-blue-400">About</a>
-       <a href="#skill" className="hover:text-blue-400">Skill</a>
-        <a href="#projects" className="hover:text-blue-400">Projects</a>
-        <a href="#contact" className="hover:text-blue-400">Contact</a>
+  <header className="site-header">
+    <div className="header-inner">
+      <a href="#home" className="brand" aria-label="Jay Prajapati, home">
+        <span className="brand-mark">JP</span>
+        <span className="brand-name">Jay Prajapati</span>
+      </a>
+      <nav className="main-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skill">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" className="nav-cta">Let&apos;s talk</a>
       </nav>
     </div>
   </header>
