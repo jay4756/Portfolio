@@ -1,6 +1,8 @@
 import React from 'react';
 import { FaReact, FaJava, FaPython, FaHtml5, FaCss3Alt, FaBootstrap, FaGitAlt } from 'react-icons/fa';
 import { SiSpringboot, SiTailwindcss, SiPostman, SiMysql, SiNumpy, SiPandas  } from 'react-icons/si';
+import { SiDocker, SiLinux, SiCisco, SiGit, SiGithub,} from "react-icons/si";
+import { FaAws } from "react-icons/fa";
 
 
 const skill = [
