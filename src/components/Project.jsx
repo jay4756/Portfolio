@@ -1,10 +1,12 @@
 import React from 'react';
 
 const projects = [
-  { title: 'Food Store', description: 'A modern food shopping experience with responsive product browsing.', tags: ['React', 'Tailwind CSS'], link: 'https://github.com/jay4756/food-store', number: '01' },
+  { title: 'Food Store', description: 'A modern food shopping experience with responsive product browsing.', tags: ['React', 'Java', 'Spring Boot', 'docker', 'AWS'], link: 'https://github.com/jay4756/food-store', number: '01' },
   { title: 'Personal Portfolio', description: 'A polished developer portfolio focused on clarity and presentation.', tags: ['React', 'JavaScript'], link: 'https://github.com/jay4756/Portfolio', number: '02' },
   { title: 'Course Management', description: 'Full-stack course management application with Spring Boot REST APIs.', tags: ['React', 'Java', 'Spring Boot'], link: 'https://github.com/jay4756/full-stack-project', number: '03' },
   { title: 'BrainBoost Game', description: 'Interactive brain-training application built as a full-stack experience.', tags: ['Java', 'Spring Boot', 'React'], link: 'https://github.com/jay4756/BrainBoostGame-', number: '04' },
+  { title: 'cybercrime', description: 'A responsive landing page for a cybersecurity awareness campaign.', tags: ['HTML', 'CSS', 'JavaScript', 'php'], link: 'https://github.com/jay4756/cybercrime', number: '05' },
+  { title: 'task-manager', description: 'A task management application with a focus on usability and efficiency.', tags: ['React', 'Java', 'Spring Boot'], link: 'https://github.com/jay4756/task_Manager', number: '06' },
 ];
 
 const Projects = () => (
